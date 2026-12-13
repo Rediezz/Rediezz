@@ -1,4 +1,7 @@
+<img alt="Static Badge" src="https://img.shields.io/badge/Captain-%23B22222?style=flat-square&label=The&labelColor=%23BE03FD">
+
 <img width="1500" height="105" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
+
 <p align="Center">
 <img width="500" height="250" alt="Tak berjudul270_20261213152919" src="https://github.com/user-attachments/assets/496f164f-0601-4be5-a1e7-5649989b7503" />
 </p>
