@@ -1,4 +1,4 @@
-<img alt="Static Badge" src="https://img.shields.io/badge/CAPTAIN-%23B22222?style=for-the-badge&logoColor=%23B22222&logoSize=3600&label=THE&labelColor=%20%23BE03FD&color=%23B22222&cacheSeconds=3600">
+<img alt="Static Badge" src="https://img.shields.io/badge/CAPTAIN-%23B22222?style=for-the-badge&logoColor=%23B22222&logoSize=3600&label=THE&labelColor=%20%23592693&color=%23B22222&cacheSeconds=3600">
 
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
 
