@@ -8,10 +8,10 @@
 </p>
 
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
-<p align="center">$${\color{#C541F7} Redie/Redys, \space red, \space Izzy, \space Green.!}$$</p>
-<p align="center">$${\color{#9E34C6} Reserved \space person}$$</p>
-<p align="center">$${\color{#762794} idk wait }$$</p>
-<p align="center">$${\color{#4F1A63} idk!}$$</p>
+<p align="center">$${\color{#B22222} Redie/Redys, \space red, \space Izzy, \space Green.!}$$</p>
+<p align="center">$${\color{#891A1A} Open \space Minded \space person}$$</p>
+<p align="center">$${\color{#671414} Red \space Fictkins \space and \space Green \space Fictkins }$$</p>
+<p align="center">$${\color{#450D0D} Among \space Us \space Show, \Space Among \space Remnant }$$</p>
 
 <p align="center">
 <img src="https://i.postimg.cc/QtHxrrsN/7ec08256.gif" width="50">
