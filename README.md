@@ -3,11 +3,15 @@
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
 
 <p align="Center">
-
 <img width="500" height="250" alt="Tak berjudul270_20261213164457" src="https://github.com/user-attachments/assets/2cc40d5e-ec4e-49e3-8bbf-4f5ee827fa39" />
 </p>
 
+<p align="Center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sevillana&size=25&duration=2500&pause=900&color=B22222&vCenter=true&width=435&lines=Hey%2C+purps+will+we+made+it%3F;%22Huh%2C+What+you+mean+Redys%3F%22;%22Something+bothering+you%3F%22;...+Maybe+yea%2C+but+i+think+it+nothing.;So...+Nevermind%2C+want+some+pizza%3F;%22That+pizza+better+have+cheese+ok%22;As+always+purps%2C+as+always+" alt="Typing SVG" /></a>
+</p>
+
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
+
 <p align="center">$${\color{#B22222} Redie/Redys, \space red, \space Izzy, \space Green.!}$$</p>
 <p align="center">$${\color{#891A1A} Open \space Minded \space person}$$</p>
 <p align="center">$${\color{#671414} Red \space Fictkins \space and \space Green \space Fictkins \space (Kinshift \space Ok) }$$</p>
