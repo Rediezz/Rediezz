@@ -14,8 +14,8 @@
 <p align="center">$${\color{#450D0D} Among \space Us \space Story, \space Among \space Us \space Show, \space Among \space Us \space Remnant}$$</p>
 
 <p align="center">
-<img src="https://i.postimg.cc/QtHxrrsN/7ec08256.gif" width="50">
 <img src="https://i.postimg.cc/Kj87bjj7/zvh91l.gif" width="50">
+<img src="https://i.postimg.cc/QtHxrrsN/7ec08256.gif" width="50">
 </p>
 
     
