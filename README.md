@@ -7,7 +7,7 @@
 </p>
 
 <p align="Center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=2500&pause=900&color=B22222&vCenter=true&width=435&lines=Hey%2C+purps+will+we+made+it%3F;%22Huh%2C+What+you+mean+Redys%3F%22;%22Something+bothering+you%3F%22;...+Maybe+yea%2C+but+i+think+it+nothing.;So...+Nevermind%2C+want+some+pizza%3F;%22That+pizza+better+have+cheese+ok%22;As+always+purps%2C+as+always+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=2500&pause=900&color=B22222&center=true&vCenter=true&width=435&lines=Hey%2C+Purple%2C+will+we+even+make+it%3F;%22Hm%2C+what+you+mean+Redys%3F%22;%22Something+is+bothering+you%3F%22;...+Maybe%2C+but+i+thinks+it+just+nothing.;So...+Nevermind.;Always%2C+want+get+some+pizza%3F;%22Better+have+cheese+on+it%2Cok%3F%22;Whatever+suit+your+mouth+purps" alt="Typing SVG" /></a>
 </p>
 
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
@@ -36,3 +36,6 @@
 </p>
 
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
+
+<p align="Center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=1000&pause=1000&color=B22222&center=true&vCenter=true&width=435&lines=Purple%2C;that's+enough.++;This+is+your+captain+speaking!" alt="Typing SVG" /></a>
