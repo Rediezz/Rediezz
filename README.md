@@ -12,6 +12,8 @@
 
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=2500&pause=900&color=B22222&center=true&vCenter=true&width=435&lines=Irresponsible...+uh%2C+G%2C+H%2C+I...+uh%2C;irresponsible.;I+don't+see+anything+in+the+manual.;I+mean%2C;I+don't+see+any+reason+why+not." alt="Typing SVG" /></a>
+
 <p align="center">$${\color{#B22222} Redie/Redys, \space red, \space Izzy, \space Green.!}$$</p>
 <p align="center">$${\color{#891A1A} Open \space Minded \space person}$$</p>
 <p align="center">$${\color{#671414} Red \space Fictkins \space and \space Green \space Fictkins \space (Kinshift \space Ok) }$$</p>
