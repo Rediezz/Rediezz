@@ -8,8 +8,19 @@
 </p>
 
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
+<p align="center">$${\color{#C541F7} Redie/Redys, \space red, \space Izzy, \space Green.!}$$</p>
+<p align="center">$${\color{#9E34C6} Reserved \space person}$$</p>
+<p align="center">$${\color{#762794} idk wait }$$</p>
+<p align="center">$${\color{#4F1A63} idk!}$$</p>
 
-sanwit h
+<p align="center">
+<img src="https://i.postimg.cc/QtHxrrsN/7ec08256.gif" width="50">
+<img src="https://i.postimg.cc/Kj87bjj7/zvh91l.gif" width="50">
+</p>
+
+    
+<p align="center"> <a href="https://nothings//shutup">Unfinish . <a</p>
+
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
 
 <p align="Center">
