@@ -35,6 +35,10 @@
 <img width="450" height="300" alt="Tak berjudul276_20261216211909" src="https://github.com/user-attachments/assets/248647b3-98bc-45a6-b494-ec6e7e295050" />
 </p>
 
+<p align="Center">
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=1500&pause=100&color=B22222&center=true&vCenter=true&width=435&lines=You+sorry%3F;YOU%3F;SORRY+FOR+ME%3F%3F%3F;FOR+ME+TO+END+UP+LIKE+THIS%3F!;YOU+WISH+ME+I+WERE+DEAD;NOW+U+DON'T+MEAN+IT%3F;You+know+what+purps.%3F;I+Will+spare+you+but%2C;The+other+dies%2C+and+after+that...;We+dies+together.+;That%2C+a+captain+order." alt="Typing SVG" /></a>
+    <
+
 <img width="1500" height="90" alt="Tak berjudul269_20261213065428" src="https://github.com/user-attachments/assets/3f7f239e-39b7-4919-babf-27fe73bcd0fc" />
 
 <p align="Center">
